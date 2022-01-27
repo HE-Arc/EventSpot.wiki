@@ -1,4 +1,3 @@
-Cahier des charges :
 # Membres du groupe
 Ilyas Boillat<br>
 David Oktay<br>
