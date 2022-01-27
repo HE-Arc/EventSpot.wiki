@@ -5,7 +5,9 @@ David Oktay<br>
 Milán Cerviño
 
 # Contexte 
-Dans le cadre du cours de développement web du 1er semestre de la 3ème année à la HE-ARC, nous réalisons une application web.
+Dans le cadre du cours de développement Web à la HE-Arc Ingénierie, un groupe de 3 étudiants de troisième année de la filière Développement Logiciel et Multimédia réalise un projet qui a pour but de développer une application Web avec le framework Django.
+
+Le projet à pour but pédagogique de former les étudiants au framework Laravel ainsi que d'autres technologies et de mettre en pratique les ateliers étudiés durant les cours associés.
 
 # Description 
 
