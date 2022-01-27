@@ -50,6 +50,11 @@ L'objectif du projet est de créer une application web en utilisant le framework
 - Notification lors d'une demande d'ami;
 - Notification lorsqu'un événement à proximité a été ajouté;
 
+### Profil utilisateur
+- Système de modification de profil :
+  - Importation d'une photo de profil;
+  - Modification du mot de passe.
+
 ### Evénements 
 - Participer à des événements (intérêt);
 - Ajout d'image pour un événements;
