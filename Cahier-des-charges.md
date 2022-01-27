@@ -35,7 +35,7 @@ L'objectif du projet est de créer une application web en utilisant le framework
 
 ### Gestion utilisateurs
 - Créer un compte;
-- Ajouter un amis;
+- Ajouter des amis;
 - Accepter/Refuser une demande d'ami;
 - Visualiser la liste d'amis;
 - Supprimer un ami.
@@ -44,7 +44,6 @@ L'objectif du projet est de créer une application web en utilisant le framework
 - Visualiser les événements à proximité;
 - Rechercher un lieu;
 - Afficher un événement depuis la carte (popup).
-
 
 ## Fonctions secondaires
 
