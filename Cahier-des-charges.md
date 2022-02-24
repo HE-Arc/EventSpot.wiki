@@ -60,3 +60,6 @@ L'objectif du projet est de créer une application web en utilisant le framework
 - Ajout d'image pour un événements;
 - Catégoriser les événements:
   - Filtrer par catégorie;
+
+# MindMap
+![image](https://user-images.githubusercontent.com/91072148/155533637-560ded87-fc61-4803-86f1-8f0e548d98a1.png)
