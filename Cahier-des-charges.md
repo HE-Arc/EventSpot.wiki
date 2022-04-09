@@ -28,6 +28,7 @@ L'objectif du projet est de créer une application web en utilisant le framework
   - Un titre;
   - Une description;
   - Une position;
+  - une image
   - Une date de début et de fin;
   - Une accessibilité (public ou amis uniquement).
 - Un invité peut uniquement visualiser les événements publique.
