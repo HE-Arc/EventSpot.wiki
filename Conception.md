@@ -2,7 +2,7 @@
 ![image](https://user-images.githubusercontent.com/90851010/162564025-a8df0e38-e8d4-4339-ae87-7021dd077b1f.png)
 
 # Model logique de données
-![image](https://user-images.githubusercontent.com/90851010/151419596-d6b6b0fd-6424-4172-9e7c-b31126418b65.png)
+![image](https://user-images.githubusercontent.com/90851010/162564505-1d67e9a1-d75c-4e26-a8cf-9b135f934d73.png)
 
 
 # Maquettes
