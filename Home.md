@@ -2,6 +2,7 @@
 - [Cahier des charges](https://github.com/HE-Arc/EventSpot/wiki/Cahier-des-charges)
 - [Conception](https://github.com/HE-Arc/EventSpot/wiki/Conception)
 - [Présentation](https://github.com/HE-Arc/EventSpot/wiki/Presentation)
+- [Déploiement](https://github.com/HE-Arc/EventSpot/wiki/Deploiement)
 
 ## Documentation API
 
