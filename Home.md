@@ -5,5 +5,5 @@
 
 ## Documentation API
 
-Swagger : https://eventspot.srvz-webapp.he-arc.ch/api/swagger
-ReDoc : https://eventspot.srvz-webapp.he-arc.ch/api/redoc
+- Swagger : https://eventspot.srvz-webapp.he-arc.ch/api/swagger
+- ReDoc : https://eventspot.srvz-webapp.he-arc.ch/api/redoc
