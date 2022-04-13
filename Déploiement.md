@@ -1,6 +1,6 @@
 # Capistrano
 
-Les automatisations suivantes ont été réalisées
+Les automatisations suivantes ont été réalisées:
 
 - Installation des dépendances
  - Django
